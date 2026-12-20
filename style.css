@@ -12,7 +12,9 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4p
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;border-bottom:1px solid var(--line)}
 .bar a{display:inline-flex;align-items:center;min-height:48px;text-decoration:none}
 .brand{font:600 19px/1 var(--display);letter-spacing:-.01em}
-.bar .other{font-weight:500;font-size:15px;color:var(--quiet)}
+.bar nav{display:flex;gap:16px;flex-wrap:wrap;justify-content:flex-end}
+.brand{white-space:nowrap;flex-shrink:0}
+.bar .other{font-weight:500;font-size:14px;color:var(--quiet);white-space:nowrap}
 .bar .other:hover{color:var(--ink)}
 .doc{padding-top:40px;padding-bottom:56px}
 h1{font:600 34px/1.1 var(--display);letter-spacing:-.02em;text-wrap:balance}
